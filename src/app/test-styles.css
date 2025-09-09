@@ -1,0 +1,11 @@
+/* Estilos de prueba */
+.test-red {
+  color: red;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Verificar si Tailwind está funcionando */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
